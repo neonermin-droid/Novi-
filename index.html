@@ -1,11 +1,73 @@
 <!DOCTYPE html>
 <html lang="bs">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Golden Beauty Touch</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 24px;
+      background-color: #faf7f5;
+      color: #222222;
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    }
+    h1 {
+      margin-top: 0;
+      color: #8c6239;
+    }
+    .proizvodi {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin: 20px 0;
+    }
+    .kartica {
+      border: 1px solid #eadfd5;
+      border-radius: 10px;
+      padding: 16px;
+      background: #fffdfb;
+    }
+    .kontakt {
+      margin-top: 20px;
+      padding: 16px;
+      background: #f5efe9;
+      border-radius: 10px;
+    }
+  </style>
 </head>
 <body>
-  <h1>Golden Beauty Touch</h1>
-  <p>Dobrodošli u našu online prodavnicu.</p>
+  <div class="container">
+    <h1>Golden Beauty Touch</h1>
+    <p>Dobrodošli u našu online prodavnicu. Pažljivo odabrani proizvodi za njegu i ljepotu na jednom mjestu.</p>
+
+    <h2>Izdvojeno iz ponude</h2>
+    <div class="proizvodi">
+      <div class="kartica">
+        <strong>Proizvod 1</strong>
+        <p>Kratak opis proizvoda i namjene.</p>
+        <p><strong>Cijena:</strong> po dogovoru / uskoro</p>
+      </div>
+      <div class="kartica">
+        <strong>Proizvod 2</strong>
+        <p>Kratak opis proizvoda i namjene.</p>
+        <p><strong>Cijena:</strong> po dogovoru / uskoro</p>
+      </div>
+    </div>
+
+    <div class="kontakt">
+      <strong>Narudžbe i upiti</strong>
+      <p>Za narudžbe i dodatne informacije javite nam se direktno putem poruke ili društvenih mreža.</p>
+    </div>
+  </div>
 </body>
 </html>
